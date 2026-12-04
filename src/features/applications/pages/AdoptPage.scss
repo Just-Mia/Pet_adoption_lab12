@@ -1,0 +1,53 @@
+.adopt-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 680px;
+
+  &__back {
+    align-self: flex-start;
+    color: var(--color-muted);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__title {
+    font-size: 1.6rem;
+  }
+
+  &__pet {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  &__photo {
+    flex: 0 0 72px;
+    height: 72px;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+
+  &__pet-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  &__pet-meta {
+    color: var(--color-muted);
+  }
+
+  &__form {
+    padding: 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+}

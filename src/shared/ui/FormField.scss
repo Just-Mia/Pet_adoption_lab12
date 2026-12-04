@@ -1,0 +1,33 @@
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  &__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  &__control {
+    width: 100%;
+    padding: 9px 12px;
+    font: inherit;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+
+    &--invalid {
+      border-color: var(--color-danger);
+    }
+  }
+
+  &__error {
+    font-size: 0.85rem;
+    color: var(--color-danger);
+  }
+}
+
+textarea.form-field__control {
+  resize: vertical;
+}

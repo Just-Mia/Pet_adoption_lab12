@@ -1,0 +1,64 @@
+.pets-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__title {
+    font-size: 1.6rem;
+  }
+
+  &__subtitle {
+    color: var(--color-muted);
+  }
+
+  &__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__count {
+    font-size: 0.9rem;
+    color: var(--color-muted);
+  }
+
+  &__view {
+    display: flex;
+    gap: 6px;
+  }
+
+  &__list {
+    display: grid;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    transition: opacity 0.15s;
+
+    &--grid {
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    }
+
+    &--list {
+      grid-template-columns: 1fr;
+    }
+
+    &[aria-busy='true'] {
+      opacity: 0.55;
+    }
+  }
+
+  &__more {
+    display: flex;
+    justify-content: center;
+  }
+}

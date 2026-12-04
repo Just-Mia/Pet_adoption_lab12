@@ -1,0 +1,34 @@
+.favorites-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__title {
+    font-size: 1.6rem;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  &__broken {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-danger);
+    border-radius: var(--radius);
+  }
+
+  &__broken-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
